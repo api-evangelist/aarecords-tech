@@ -1,0 +1,28 @@
+aid: aarecords-tech
+name: Anime Akashic Records
+description: 'Anime Akashic Records is a company surfaced via the API Evangelist harvest backlog (source:
+  new-submission) and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/aarecords-tech/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-27'
+modified: '2026-12-27'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://aarecords.tech/
+- type: Documentation
+  url: https://aarecords.tech/docs
+x-submission-notes: 'Site answers 200 for any path, so trust only the API host: OpenAPI https://api.aarecords.tech/openapi.json
+  (35 paths), MCP https://mcp.aarecords.tech/mcp. SDKs on PyPI, npm, crates.io.'
+x-submission-probe: specs and docs answered 200 on 2026-12-27
