@@ -66,7 +66,7 @@
 
 Anime Akashic Records (AAR) provides a Semantic Anime API and MCP server offering search, recommendation, and lore capabilities across a massive catalog of anime, manga, light novels, visual novels, manhwa, and manhua. It enables natural‑language discovery of over 221,000 works, multi‑seed recommendations, spoiler‑safe lore queries, and cross‑platform ID mapping to MyAnimeList, AniList, AniDB, Kitsu, VNDB, TMDB, and IMDb. The service is documented at https://aarecords.tech/docs and includes pricing, privacy, and terms pages.
 
-**Areas:** Company
+**Areas:** Company · Anime · API · Search · Recommendation
 
 ## Anime Akashic Records on APIs.io
 
@@ -78,6 +78,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://aarecords.tech/)
 - [Documentation](https://aarecords.tech/docs)
+- [Getting started](https://aarecords.tech/docs)
+- [API reference](https://aarecords.tech/docs)
+- [Pricing](https://aarecords.tech/pricing)
+- [Support](https://aarecords.tech/contact)
+- [Terms of service](https://aarecords.tech/terms)
+- [Privacy policy](https://aarecords.tech/privacy)
 
 ## API Evangelist rating
 
