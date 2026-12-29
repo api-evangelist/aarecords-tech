@@ -66,11 +66,76 @@
 
 Anime Akashic Records (AAR) provides a Semantic Anime API and MCP server offering search, recommendation, and lore capabilities across a massive catalog of anime, manga, light novels, visual novels, manhwa, and manhua. It enables natural‑language discovery of over 221,000 works, multi‑seed recommendations, spoiler‑safe lore queries, and cross‑platform ID mapping to MyAnimeList, AniList, AniDB, Kitsu, VNDB, TMDB, and IMDb. The service is documented at https://aarecords.tech/docs and includes pricing, privacy, and terms pages.
 
-**Areas:** Company · Anime · API · Search · Recommendation
+**Areas:** Company · Anime · API · Search · Recommendation · Semantic · Catalog · MCP
 
 ## Anime Akashic Records on APIs.io
 
 Everything profiled for Anime Akashic Records is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/aarecords-tech/](https://apis.io/providers/aarecords-tech/)** — or go straight to one of the APIs or properties below.
+
+### APIs (16)
+
+- [Anime Akashic Records Account & Utilities API](https://apis.io/apis/aarecords-tech/aarecords-tech-account-utilities-api/) — The Account & Utilities API from Anime Akashic Records, for account & utilities.
+- [Anime Akashic Records Advanced Lore Engine (Scenes / Episodes / Arcs) API](https://apis.io/apis/aarecords-tech/aarecords-tech-advanced-lore-engine-scenes-episodes-arcs-api/) — The Advanced Lore Engine (Scenes / Episodes / Arcs) API from Anime Akashic Records, for advanced lore engine (scenes / episodes / arcs).
+- [Anime Akashic Records Ask API](https://apis.io/apis/aarecords-tech/aarecords-tech-ask-api/) — The Ask API from Anime Akashic Records, for ask.
+- [Anime Akashic Records Autocomplete API](https://apis.io/apis/aarecords-tech/aarecords-tech-autocomplete-api/) — The Autocomplete API from Anime Akashic Records, for autocomplete.
+- [Anime Akashic Records Character Visuals API](https://apis.io/apis/aarecords-tech/aarecords-tech-character-visuals-api/) — The Character Visuals API from Anime Akashic Records, for character visuals.
+- [Anime Akashic Records Contributions API](https://apis.io/apis/aarecords-tech/aarecords-tech-contributions-api/) — The Contributions API from Anime Akashic Records, for contributions.
+- [Anime Akashic Records Full Llms.txt API](https://apis.io/apis/aarecords-tech/aarecords-tech-full-llms-txt-api/) — The Full Llms.txt API from Anime Akashic Records, for full llms.txt.
+- [Anime Akashic Records Health API](https://apis.io/apis/aarecords-tech/aarecords-tech-health-api/) — The Health API from Anime Akashic Records, for health.
+- [Anime Akashic Records Llms Full.txt API](https://apis.io/apis/aarecords-tech/aarecords-tech-llms-full-txt-api/) — The Llms Full.txt API from Anime Akashic Records, for llms full.txt.
+- [Anime Akashic Records Llms.txt API](https://apis.io/apis/aarecords-tech/aarecords-tech-llms-txt-api/) — The Llms.txt API from Anime Akashic Records, for llms.txt.
+- [Anime Akashic Records Recommend API](https://apis.io/apis/aarecords-tech/aarecords-tech-recommend-api/) — The Recommend API from Anime Akashic Records, for recommend.
+- [Anime Akashic Records Resolve API](https://apis.io/apis/aarecords-tech/aarecords-tech-resolve-api/) — The Resolve API from Anime Akashic Records, for resolve.
+- [Anime Akashic Records Search API](https://apis.io/apis/aarecords-tech/aarecords-tech-search-api/) — The Search API from Anime Akashic Records, for search.
+- [Anime Akashic Records Stats API](https://apis.io/apis/aarecords-tech/aarecords-tech-stats-api/) — The Stats API from Anime Akashic Records, for stats.
+- [Anime Akashic Records Suggest API](https://apis.io/apis/aarecords-tech/aarecords-tech-suggest-api/) — The Suggest API from Anime Akashic Records, for suggest.
+- [Anime Akashic Records Utility API](https://apis.io/apis/aarecords-tech/aarecords-tech-utility-api/) — The Utility API from Anime Akashic Records, for utility.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Anime Akashic Records Agentic Access](https://apis.io/agentic-access/aarecords-tech/aarecords-tech-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [AdvancedRecommendRequest](https://apis.io/schemas/aarecords-tech/aarecords-tech-advanced-recommend-request/)
+- [AdvancedSearchRequest](https://apis.io/schemas/aarecords-tech/aarecords-tech-advanced-search-request/)
+- [LoreAskRequest](https://apis.io/schemas/aarecords-tech/aarecords-tech-lore-ask-request/)
+- [RecommendRequest](https://apis.io/schemas/aarecords-tech/aarecords-tech-recommend-request/)
+- [SearchRequest](https://apis.io/schemas/aarecords-tech/aarecords-tech-search-request/)
+- [V2SearchRequest](https://apis.io/schemas/aarecords-tech/aarecords-tech-v2-search-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Aarecords Tech Context](https://apis.io/jsonld/aarecords-tech/aarecords-tech-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Anime Akashic Records API Rules](https://apis.io/rules/aarecords-tech/aarecords-tech-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Anime Akashic Records Authentication](https://apis.io/security/aarecords-tech/aarecords-tech-authentication/)
+- [Anime Akashic Records Domain Security](https://apis.io/security/aarecords-tech/aarecords-tech-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Anime Akashic Records Plans Pricing](https://apis.io/plans/aarecords-tech/aarecords-tech-plans-pricing/)
 
 ## Where to find this API
 
@@ -87,7 +152,59 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/aarecords-tech/](https://apis.io/providers/aarecords-tech/).
+**Kin Score 54.0** — developing · rubric 0.44.1 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 69.6 |
+| Contract quality | 62.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 57.4 |
+| Access clarity | 48.5 |
+
+**Agent readiness 39.1** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 19.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/aarecords-tech/](https://apis.io/providers/aarecords-tech/).
 
 ## How this profile is made
 
